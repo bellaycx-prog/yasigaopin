@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella雅思高频词 - 英语单词学习</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== CSS Variables ===== */
+    :root {
+      --primary: #2D5A7B;
+      --secondary: #4A90A4;
+      --accent: #F5A623;
+      --bg: #F8FAFC;
+      --card-bg: #FFFFFF;
+      --text-main: #1A1A2E;
+      --text-sub: #6B7280;
+      --success: #10B981;
+      --danger: #EF4444;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.12);
+      --transition: 0.3s ease;
+      --radius: 16px;
+    }
+
+    /* ===== Reset & Base ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Noto Sans SC', 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* ===== Utility Classes ===== */
+    .hidden {
+      display: none !important;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ===== Navigation ===== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: var(--card-bg);
+      box-shadow: var(--shadow);
+      z-index: 100;
+      padding: 12px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar-brand {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .navbar-brand svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .navbar-menu {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-link {
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--text-sub);
+      font-weight: 500;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .nav-link:hover {
+      background: rgba(45, 90, 123, 0.1);
+      color: var(--primary);
+    }
+
+    .nav-link.active {
+      background: var(--primary);
+      color: white;
+    }
+
+    .navbar-user {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .username {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .btn-logout {
+      background: transparent;
+      border: 1px solid var(--danger);
+      color: var(--danger);
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .btn-logout:hover {
+      background: var(--danger);
+      color: white;
+    }
+
+    /* ===== Main Content Area ===== */
+    .main-content {
+      padding-top: 80px;
+      min-height: 100vh;
+    }
+
+    /* ===== Login Page ===== */
+    .login-page {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2D5A7B 0%, #4A90A4 100%);
+    }
+
+    .login-card {
+      background: var(--card-bg);
+      padding: 48px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-hover);
+      text-align: center;
+      width: 100%;
+      max-width: 400px;
+      animation: slideUp 0.6s ease;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .login-logo {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 24px;
+    }
+
+    .login-title {
+      font-size: 28px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .login-subtitle {
+      color: var(--text-sub);
+      margin-bottom: 32px;
+    }
+
+    .login-input {
+      width: 100%;
+      padding: 14px 20px;
+      border: 2px solid #E5E7EB;
+      border-radius: 12px;
+      font-size: 16px;
+      margin-bottom: 20px;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .login-input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .btn-primary {
+      width: 100%;
+      padding: 14px 24px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-primary:hover {
+      background: var(--secondary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* ===== Section Pages ===== */
+    .page-section {
+      padding: 24px;
+      padding-top: 100px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 24px;
+      color: var(--primary);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* ===== Word Card (Learning Page) ===== */
+    .word-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 40px;
+      text-align: center;
+      margin-bottom: 24px;
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .word-english {
+      font-family: 'Poppins', sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .word-meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .word-phonetic {
+      font-size: 16px;
+      color: var(--secondary);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .word-pos {
+      font-size: 13px;
+      color: #6B7280;
+      background: #E5E7EB;
+      padding: 2px 10px;
+      border-radius: 12px;
+    }
+
+    .word-frequency {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .word-definition {
+      font-size: 20px;
+      color: var(--secondary);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .word-definition-en {
+      font-size: 16px;
+      color: var(--text-sub);
+      margin-bottom: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px dashed #E5E7EB;
+    }
+
+    .word-example {
+      font-size: 15px;
+      padding: 16px;
+      background: #F3F4F6;
+      border-radius: 12px;
+      margin-top: 16px;
+      text-align: left;
+    }
+
+    .word-example-en {
+      font-style: italic;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .word-example-cn {
+      color: var(--secondary);
+    }
+
+    .word-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+
+    .btn-show {
+      padding: 12px 28px;
+      background: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-show:hover {
+      background: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .btn-collect {
+      padding: 12px 20px;
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-collect:hover:not(:disabled) {
+      background: var(--accent);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .btn-collect:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      background: var(--accent);
+      color: white;
+    }
+
+    .btn-collect .star {
+      font-size: 18px;
+    }
+
+    .word-nav {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .btn-nav {
+      padding: 10px 24px;
+      background: var(--card-bg);
+      border: 2px solid #E5E7EB;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      color: var(--text-sub);
+    }
+
+    .btn-nav:hover:not(:disabled) {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .btn-nav:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .word-counter {
+      text-align: center;
+      color: var(--text-sub);
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    /* ===== Collection Page ===== */
+    .collection-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .collection-item {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      animation: slideIn 0.3s ease;
+    }
+
+    @keyframes slideIn {
+      from {
+        opacity: 0;
+        transform: translateX(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .collection-word {
+      flex: 1;
+    }
+
+    .collection-word h3 {
+      font-family: 'Poppins', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+
+    .collection-word p {
+      color: var(--secondary);
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .collection-word span {
+      font-size: 13px;
+      color: var(--text-sub);
+      font-style: italic;
+    }
+
+    .mastery-badge {
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 500;
+      margin-left: 8px;
+    }
+
+    .mastery-0 { background: #FEE2E2; color: #991B1B; }
+    .mastery-1 { background: #FEF3C7; color: #92400E; }
+    .mastery-2 { background: #D1FAE5; color: #065F46; }
+
+    .collection-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-remove {
+      padding: 8px 16px;
+      background: transparent;
+      border: 1px solid var(--danger);
+      color: var(--danger);
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-remove:hover {
+      background: var(--danger);
+      color: white;
+    }
+
+    .btn-review-item {
+      padding: 8px 16px;
+      background: var(--success);
+      border: none;
+      color: white;
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-review-item:hover {
+      background: #059669;
+    }
+
+    .btn-start-review {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 24px;
+      transition: var(--transition);
+    }
+
+    .btn-start-review:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--text-sub);
+    }
+
+    .empty-state svg {
+      width: 80px;
+      height: 80px;
+      margin-bottom: 16px;
+      opacity: 0.5;
+    }
+
+    /* ===== Flashcard Review Page ===== */
+    .review-header {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+      margin-bottom: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .progress-info {
+      display: flex;
+      gap: 24px;
+    }
+
+    .progress-item {
+      text-align: center;
+    }
+
+    .progress-item .count {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .progress-item .label {
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .flashcard-container {
+      perspective: 1000px;
+      margin-bottom: 32px;
+    }
+
+    .flashcard {
+      width: 100%;
+      height: 360px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      cursor: pointer;
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-hover);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      background: var(--card-bg);
+    }
+
+    .flashcard-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(135deg, #FFFFFF 0%, #F8FAFC 100%);
+    }
+
+    .flashcard-word {
+      font-family: 'Poppins', sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .flashcard-hint {
+      color: var(--text-sub);
+      font-size: 14px;
+      margin-top: 16px;
+    }
+
+    .flashcard-definition {
+      font-size: 20px;
+      color: var(--secondary);
+      margin-bottom: 12px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .flashcard-definition-en {
+      font-size: 15px;
+      color: var(--text-sub);
+      margin-bottom: 16px;
+      text-align: center;
+      font-style: italic;
+    }
+
+    .flashcard-example {
+      font-size: 14px;
+      color: var(--text-sub);
+      text-align: left;
+      padding: 16px;
+      background: #F3F4F6;
+      border-radius: 10px;
+      width: 100%;
+    }
+
+    .review-controls {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    .btn-know, .btn-dont-know {
+      flex: 1;
+      max-width: 200px;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-know {
+      background: var(--success);
+      color: white;
+    }
+
+    .btn-know:hover {
+      background: #059669;
+      transform: translateY(-2px);
+    }
+
+    .btn-dont-know {
+      background: var(--danger);
+      color: white;
+    }
+
+    .btn-dont-know:hover {
+      background: #DC2626;
+      transform: translateY(-2px);
+    }
+
+    .review-complete {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .review-complete svg {
+      width: 100px;
+      height: 100px;
+      margin-bottom: 24px;
+    }
+
+    .review-complete h2 {
+      font-size: 28px;
+      color: var(--success);
+      margin-bottom: 12px;
+    }
+
+    .review-complete p {
+      color: var(--text-sub);
+      margin-bottom: 24px;
+    }
+
+    .btn-back-home {
+      padding: 14px 32px;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .btn-back-home:hover {
+      background: var(--secondary);
+    }
+
+    /* ===== Toast Notification ===== */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--text-main);
+      color: white;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 15px;
+      z-index: 1000;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 600px) {
+      .navbar {
+        padding: 10px 16px;
+      }
+
+      .navbar-brand span {
+        display: none;
+      }
+
+      .nav-link {
+        padding: 6px 10px;
+        font-size: 14px;
+      }
+
+      .username {
+        display: none;
+      }
+
+      .login-card {
+        padding: 32px 24px;
+        margin: 16px;
+      }
+
+      .word-english {
+        font-size: 28px;
+      }
+
+      .word-card {
+        padding: 24px;
+      }
+
+      .word-meta {
+        gap: 8px;
+      }
+
+      .collection-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .collection-actions {
+        flex-direction: row;
+        width: 100%;
+      }
+
+      .collection-actions button {
+        flex: 1;
+      }
+
+      .flashcard {
+        height: 320px;
+      }
+
+      .flashcard-word {
+        font-size: 32px;
+      }
+
+      .review-controls {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .btn-know, .btn-dont-know {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== Login Page ===== -->
+  <section id="login-page" class="login-page">
+    <div class="login-card">
+      <svg class="login-logo" viewBox="0 0 80 80" fill="none">
+        <circle cx="40" cy="40" r="36" fill="#2D5A7B"/>
+        <path d="M24 52L32 28L40 44L48 28L56 52" stroke="#F5A623" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="32" cy="28" r="3" fill="#fff"/>
+        <circle cx="48" cy="28" r="3" fill="#fff"/>
+      </svg>
+      <h1 class="login-title">Bella雅思高频词</h1>
+      <p class="login-subtitle">开启你的雅思单词学习之旅</p>
+      <input type="text" id="username-input" class="login-input" placeholder="请输入用户名" maxlength="20">
+      <button class="btn-primary" onclick="handleLogin()">开始学习</button>
+    </div>
+  </section>
+
+  <!-- ===== Main App (Hidden until login) ===== -->
+  <div id="main-app" class="hidden">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="navbar-brand">
+        <svg viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="12" fill="#2D5A7B"/>
+          <path d="M8 18L11 10L14 15L17 10L20 18" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Bella雅思高频词</span>
+      </div>
+      <div class="navbar-menu">
+        <a class="nav-link" data-page="learn" onclick="switchPage('learn')">学习新词</a>
+        <a class="nav-link" data-page="collection" onclick="switchPage('collection')">我的收藏</a>
+        <a class="nav-link" data-page="review" onclick="switchPage('review')">背单词</a>
+      </div>
+      <div class="navbar-user">
+        <span class="username" id="display-username"></span>
+        <button class="btn-logout" onclick="handleLogout()">退出登录</button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- ===== Learning Page ===== -->
+      <section id="learn-page" class="page-section">
+        <h2 class="section-title">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="4" width="24" height="20" rx="2" stroke="#2D5A7B" stroke-width="2"/>
+            <path d="M6 10H22M6 14H18M6 18H20" stroke="#2D5A7B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          学习新词
+        </h2>
+
+        <div class="word-card">
+          <h3 class="word-english" id="current-word"></h3>
+          <div class="word-meta">
+            <span class="word-phonetic" id="word-phonetic"></span>
+            <span class="word-pos" id="word-pos"></span>
+            <span class="word-frequency" id="word-frequency"></span>
+          </div>
+          <div class="word-definition hidden" id="word-definition"></div>
+          <div class="word-definition-en hidden" id="word-definition-en"></div>
+          <div class="word-example hidden" id="word-example"></div>
+
+          <div class="word-actions">
+            <button class="btn-show" id="btn-show-definition" onclick="toggleDefinition()">显示释义</button>
+            <button class="btn-collect" id="btn-collect" onclick="collectWord()">
+              <span class="star">⭐</span>
+              <span id="collect-text">收藏</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="word-nav">
+          <button class="btn-nav" id="btn-prev" onclick="prevWord()">← 上一个</button>
+          <button class="btn-nav" id="btn-next" onclick="nextWord()">下一个 →</button>
+        </div>
+
+        <div class="word-counter" id="word-counter"></div>
+      </section>
+
+      <!-- ===== Collection Page ===== -->
+      <section id="collection-page" class="page-section hidden">
+        <h2 class="section-title">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 4L17.5 10.5L25 11.5L19.5 16.5L21 24L14 20L7 24L8.5 16.5L3 11.5L10.5 10.5L14 4Z" stroke="#F5A623" stroke-width="2" stroke-linejoin="round"/>
+          </svg>
+          我的收藏
+        </h2>
+
+        <button class="btn-start-review" id="btn-start-review" onclick="startReview()">
+          开始背诵 →
+        </button>
+
+        <div class="collection-list" id="collection-list"></div>
+
+        <div class="empty-state hidden" id="empty-collection">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="36" stroke="#E5E7EB" stroke-width="2"/>
+            <path d="M25 50L35 35L45 45L55 30" stroke="#E5E7EB" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <p>还没有收藏任何单词</p>
+          <p>去学习页添加一些吧！</p>
+        </div>
+      </section>
+
+      <!-- ===== Review Page ===== -->
+      <section id="review-page" class="page-section hidden">
+        <h2 class="section-title">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect x="3" y="6" width="22" height="16" rx="2" stroke="#2D5A7B" stroke-width="2"/>
+            <path d="M8 12H20M8 16H16" stroke="#2D5A7B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          背单词
+        </h2>
+
+        <div id="review-content">
+          <div class="review-header">
+            <div class="progress-info">
+              <div class="progress-item">
+                <div class="count" id="mastered-count">0</div>
+                <div class="label">已掌握</div>
+              </div>
+              <div class="progress-item">
+                <div class="count" id="remaining-count">0</div>
+                <div class="label">剩余</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flashcard-container">
+            <div class="flashcard" id="flashcard" onclick="flipCard()">
+              <div class="flashcard-face flashcard-front">
+                <div class="flashcard-word" id="flashcard-word"></div>
+                <div class="flashcard-hint">点击卡片查看释义</div>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <div class="flashcard-definition" id="flashcard-definition"></div>
+                <div class="flashcard-definition-en" id="flashcard-definition-en"></div>
+                <div class="flashcard-example" id="flashcard-example"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-controls">
+            <button class="btn-dont-know" onclick="handleDontKnow()">不认识</button>
+            <button class="btn-know" onclick="handleKnow()">认识</button>
+          </div>
+        </div>
+
+        <div class="review-complete hidden" id="review-complete">
+          <svg viewBox="0 0 100 100" fill="none">
+            <circle cx="50" cy="50" r="45" fill="#D1FAE5"/>
+            <path d="M30 50L45 65L70 35" stroke="#10B981" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h2>本轮背诵完成！</h2>
+          <p id="review-summary"></p>
+          <button class="btn-back-home" onclick="switchPage('learn')">返回学习</button>
+        </div>
+
+        <div class="empty-state hidden" id="no-words-review">
+          <svg viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="36" stroke="#E5E7EB" stroke-width="2"/>
+            <path d="M25 50L35 35L45 45L55 30" stroke="#E5E7EB" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <p>没有可背诵的单词</p>
+          <p>先去收藏一些单词吧！</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* ===== IELTS Word Library (195 words) ===== */
+    /* Each word contains: phonetic, pos (part of speech), frequency, definition_cn, definition_en, example_en, example_cn */
+    const wordLibrary = [
+      { word: "water", phonetic: "/ˈwɔːtə(r)/", pos: "n.", frequency: "考频300+次", definition_cn: "水", definition_en: "a clear liquid, without colour or taste, that falls as rain, is in lakes, rivers and seas, and is used for drinking, washing, etc.", example_en: "Drinking enough water is essential for good health.", example_cn: "饮用足够的水对健康至关重要。" },
+      { word: "card", phonetic: "/kɑːd/", pos: "n.", frequency: "考频290+次", definition_cn: "卡片；信用卡", definition_en: "a small piece of stiff paper or plastic with information on it, especially used for identification or payment", example_en: "You can pay by cash or credit card.", example_cn: "您可以用现金或信用卡支付。" },
+      { word: "centre", phonetic: "/ˈsentə(r)/", pos: "n.", frequency: "考频285+次", definition_cn: "中心；中央", definition_en: "the middle point or part of something", example_en: "The city centre is always busy with tourists.", example_cn: "市中心总是挤满了游客。" },
+      { word: "group", phonetic: "/ɡruːp/", pos: "n.", frequency: "考频280+次", definition_cn: "组；群；团体", definition_en: "a number of people or things that are together in the same place or that are connected in some way", example_en: "Students often work in small groups during seminars.", example_cn: "学生在研讨会期间经常以小组形式工作。" },
+      { word: "insurance", phonetic: "/ɪnˈʃʊərəns/", pos: "n.", frequency: "考频275+次", definition_cn: "保险", definition_en: "an arrangement with a company in which you pay them regular amounts of money and they agree to pay the costs if something bad happens", example_en: "Travel insurance is recommended for international trips.", example_cn: "建议为国际旅行购买旅行保险。" },
+      { word: "research", phonetic: "/rɪˈsɜːtʃ/", pos: "n./v.", frequency: "考频270+次", definition_cn: "研究；调查", definition_en: "a careful study of a subject, especially in order to discover new facts or information", example_en: "The university is conducting important research into renewable energy.", example_cn: "该大学正在进行关于可再生能源的重要研究。" },
+      { word: "essay", phonetic: "/ˈeseɪ/", pos: "n.", frequency: "考频265+次", definition_cn: "短文；论说文", definition_en: "a short piece of writing on a particular subject, especially one done by students as part of the work for a course", example_en: "You need to submit your essay by Friday.", example_cn: "你需要在周五前提交论文。" },
+      { word: "vocabulary", phonetic: "/vəˈkæbjələri/", pos: "n.", frequency: "考频260+次", definition_cn: "词汇；词汇量", definition_en: "all the words that a person knows or uses; all the words in a particular language", example_en: "Reading widely can help you expand your vocabulary.", example_cn: "广泛阅读可以帮助你扩大词汇量。" },
+      { word: "transport", phonetic: "/ˈtrænspɔːt/", pos: "n.", frequency: "考频255+次", definition_cn: "交通运输；运输工具", definition_en: "a system for carrying people or goods from one place to another using vehicles, roads, etc.", example_en: "Public transport in the city is very efficient.", example_cn: "这座城市的公共交通非常高效。" },
+      { word: "wood", phonetic: "/wʊd/", pos: "n.", frequency: "考频250+次", definition_cn: "木材；木头", definition_en: "the hard material that the trunk and branches of a tree are made of", example_en: "The table is made of solid wood.", example_cn: "这张桌子是由实木制成的。" },
+      { word: "park", phonetic: "/pɑːk/", pos: "n./v.", frequency: "考频245+次", definition_cn: "n. 公园；v. 停车", definition_en: "(n.) a public area of land with grass and trees. (v.) to leave a vehicle in a particular place", example_en: "Let's have a picnic in the park this weekend.", example_cn: "我们这周末去公园野餐吧。" },
+      { word: "exhibition", phonetic: "/ˌeksɪˈbɪʃn/", pos: "n.", frequency: "考频240+次", definition_cn: "展览；展览会", definition_en: "a collection of things that are shown to the public", example_en: "There's a new photography exhibition at the art gallery.", example_cn: "美术馆有一个新的摄影展。" },
+      { word: "museum", phonetic: "/mjuˈziːəm/", pos: "n.", frequency: "考频235+次", definition_cn: "博物馆", definition_en: "a building in which objects of artistic, cultural, historical or scientific interest are kept and shown to the public", example_en: "The Natural History Museum is popular with children.", example_cn: "自然历史博物馆很受孩子们欢迎。" },
+      { word: "Spanish", phonetic: "/ˈspænɪʃ/", pos: "adj./n.", frequency: "考频230+次", definition_cn: "adj. 西班牙的；n. 西班牙语", definition_en: "(adj.) from or connected with Spain. (n.) the language of Spain", example_en: "She is learning Spanish because she plans to travel to South America.", example_cn: "她正在学习西班牙语，因为她计划去南美旅行。" },
+      { word: "garden", phonetic: "/ˈɡɑːdn/", pos: "n.", frequency: "考频225+次", definition_cn: "花园；菜园", definition_en: "a piece of land next to or around your house where you can grow flowers, fruit, vegetables, etc.", example_en: "They have a beautiful garden with a pond.", example_cn: "他们有一个带池塘的美丽花园。" },
+      { word: "data", phonetic: "/ˈdeɪtə/", pos: "n.", frequency: "考频220+次", definition_cn: "数据；资料", definition_en: "facts or information, especially when examined and used to find out things or to make decisions", example_en: "The research is based on data collected over ten years.", example_cn: "这项研究基于十年间收集的数据。" },
+      { word: "garage", phonetic: "/ˈɡærɑːʒ/", pos: "n.", frequency: "考频218次", definition_cn: "车库；汽车修理厂", definition_en: "a building for keeping cars in; a place where vehicles are repaired", example_en: "We keep our bicycles in the garage.", example_cn: "我们把自行车放在车库里。" },
+      { word: "sports", phonetic: "/spɔːts/", pos: "n.", frequency: "考频217次", definition_cn: "体育运动", definition_en: "physical activity that you do for exercise and enjoyment", example_en: "Playing sports is a good way to stay healthy.", example_cn: "进行体育运动是保持健康的好方法。" },
+      { word: "range", phonetic: "/reɪndʒ/", pos: "n./v.", frequency: "考频217次", definition_cn: "n. 范围；v. 变化", definition_en: "(n.) a variety of things of a particular type. (v.) to vary between two amounts", example_en: "The supermarket offers a wide range of organic products.", example_cn: "这家超市提供各种各样的有机产品。" },
+      { word: "hotel", phonetic: "/həʊˈtel/", pos: "n.", frequency: "考频216次", definition_cn: "旅馆；饭店", definition_en: "a building where people stay, usually for a short time, paying for their rooms and meals", example_en: "We've booked a hotel near the airport for our first night.", example_cn: "我们第一晚在机场附近预订了一家酒店。" },
+      { word: "replace", phonetic: "/rɪˈpleɪs/", pos: "v.", frequency: "考频216次", definition_cn: "取代；更换", definition_en: "to be used instead of something/somebody else", example_en: "Renewable energy is gradually replacing fossil fuels.", example_cn: "可再生能源正在逐步取代化石燃料。" },
+      { word: "coconut", phonetic: "/ˈkəʊkənʌt/", pos: "n.", frequency: "考频191次", definition_cn: "椰子", definition_en: "the large nut of a tropical tree, which has a hard brown shell containing white flesh", example_en: "Coconut oil is widely used in cooking and cosmetics.", example_cn: "椰子油广泛应用于烹饪和化妆品中。" },
+      { word: "community", phonetic: "/kəˈmjuːnəti/", pos: "n.", frequency: "考频186次", definition_cn: "社区；团体", definition_en: "all the people who live in a particular area when talked about as a group", example_en: "The library plays a vital role in the local community.", example_cn: "图书馆在当地社区中扮演着至关重要的角色。" },
+      { word: "despite", phonetic: "/dɪˈspaɪt/", pos: "prep.", frequency: "考频185次", definition_cn: "尽管；即使", definition_en: "without being affected by; in spite of", example_en: "Despite the heavy rain, the match continued.", example_cn: "尽管下着大雨，比赛仍继续进行。" },
+      { word: "habitat", phonetic: "/ˈhæbɪtæt/", pos: "n.", frequency: "考频180次", definition_cn: "栖息地", definition_en: "the place where a particular type of animal or plant is normally found", example_en: "Deforestation destroys the natural habitat of many animals.", example_cn: "森林砍伐破坏了许多动物的自然栖息地。" },
+      { word: "deposit", phonetic: "/dɪˈpɒzɪt/", pos: "n.", frequency: "考频177次", definition_cn: "储备；存款", definition_en: "a sum of money that is paid into a bank account; a sum of money given as the first part of a larger payment", example_en: "You need to pay a deposit to secure your booking.", example_cn: "您需要支付定金以确保您的预订。" },
+      { word: "institute", phonetic: "/ˈɪnstɪtjuːt/", pos: "n.", frequency: "考频174次", definition_cn: "协会；学院", definition_en: "an organization that has a particular purpose, especially one that is connected with education", example_en: "She works at a medical research institute.", example_cn: "她在一家医学研究所工作。" },
+      { word: "proportion", phonetic: "/prəˈpɔːʃn/", pos: "n.", frequency: "考频166次", definition_cn: "比例；部分", definition_en: "a part or share of a whole", example_en: "A large proportion of the budget is spent on education.", example_cn: "预算的很大一部分被用于教育。" },
+      { word: "corpus", phonetic: "/ˈkɔːpəs/", pos: "n.", frequency: "考频163次", definition_cn: "资料；文集", definition_en: "(linguistics) a collection of written or spoken texts", example_en: "Linguists use a large corpus of texts to study language patterns.", example_cn: "语言学家使用大型文本语料库来研究语言模式。" },
+      { word: "reserve", phonetic: "/rɪˈzɜːv/", pos: "v.", frequency: "考频162次", definition_cn: "预订；保留", definition_en: "to ask for a seat, table, room, etc. to be available for you at a future time", example_en: "I'd like to reserve a table for two, please.", example_cn: "我想预订一张两人桌。" },
+      { word: "extend", phonetic: "/ɪkˈstend/", pos: "v.", frequency: "考频160次", definition_cn: "延长；延伸", definition_en: "to make something longer or larger", example_en: "The museum has decided to extend its opening hours during the summer.", example_cn: "博物馆决定在夏季延长开放时间。" },
+      { word: "recommend", phonetic: "/ˌrekəˈmend/", pos: "v.", frequency: "考频158次", definition_cn: "推荐；劝告", definition_en: "to tell somebody that something is good or useful", example_en: "I would highly recommend this restaurant.", example_cn: "我强烈推荐这家餐厅。" },
+      { word: "award", phonetic: "/əˈwɔːd/", pos: "v.", frequency: "考频158次", definition_cn: "授予；奖给", definition_en: "to make an official decision to give something to somebody as a prize, etc.", example_en: "She was awarded a scholarship for her outstanding academic performance.", example_cn: "她因出色的学术表现被授予奖学金。" },
+      { word: "bilingual", phonetic: "/ˌbaɪˈlɪŋɡwəl/", pos: "adj./n.", frequency: "考频130次", definition_cn: "会两种语言的(人)", definition_en: "able to speak two languages equally well; using two languages", example_en: "Growing up in a bilingual family can be beneficial for cognitive development.", example_cn: "在双语家庭中长大对认知发展有益。" },
+      { word: "purchase", phonetic: "/ˈpɜːtʃəs/", pos: "v./n.", frequency: "考频126次", definition_cn: "购买", definition_en: "(v.) to buy something. (n.) the act or process of buying something", example_en: "You can make your purchase online or in-store.", example_cn: "您可以在线或店内购买。" },
+      { word: "ignore", phonetic: "/ɪɡˈnɔː(r)/", pos: "v.", frequency: "考频126次", definition_cn: "忽视；不理睬", definition_en: "to pay no attention to something", example_en: "It is dangerous to ignore the warning signs.", example_cn: "忽视警告信号是危险的。" },
+      { word: "register", phonetic: "/ˈredʒɪstə(r)/", pos: "v./n.", frequency: "考频126次", definition_cn: "登记；注册", definition_en: "to record your name on an official list", example_en: "You must register for the course by the end of this week.", example_cn: "您必须在本周末之前注册这门课程。" },
+      { word: "arctic", phonetic: "/ˈɑːktɪk/", pos: "adj./n.", frequency: "考频125次", definition_cn: "adj. 北极的；n. 北极", definition_en: "(adj.) connected with the region around the North Pole. (n.) the region around the North Pole", example_en: "The Arctic region is particularly vulnerable to climate change.", example_cn: "北极地区特别容易受到气候变化的影响。" },
+      { word: "external", phonetic: "/ɪkˈstɜːnl/", pos: "adj.", frequency: "考频123次", definition_cn: "外部的；外面的", definition_en: "connected with or situated on the outside of something", example_en: "The building's external walls need repairing.", example_cn: "这栋建筑的外墙需要修缮。" },
+      { word: "campaign", phonetic: "/kæmˈpeɪn/", pos: "n.", frequency: "考频120次", definition_cn: "运动；战役", definition_en: "a series of planned activities that are intended to achieve a particular aim", example_en: "The government has launched a campaign to promote healthy eating.", example_cn: "政府发起了一项促进健康饮食的运动。" },
+      { word: "assess", phonetic: "/əˈses/", pos: "v.", frequency: "考频115次", definition_cn: "评估；评定", definition_en: "to make a judgement about the nature or quality of somebody/something", example_en: "Teachers need to assess students' progress regularly.", example_cn: "教师需要定期评估学生的进步。" },
+      { word: "division", phonetic: "/dɪˈvɪʒn/", pos: "n.", frequency: "考频114次", definition_cn: "分开；分配", definition_en: "the process or result of dividing into separate parts", example_en: "There is a clear division of labor within the team.", example_cn: "团队内部有明确的分工。" },
+      { word: "executive", phonetic: "/ɪɡˈzekjətɪv/", pos: "n./adj.", frequency: "考频112次", definition_cn: "n. 执行官；adj. 行政的", definition_en: "(n.) a person who has an important job as a manager. (adj.) connected with managing a business", example_en: "The executive board will make the final decision.", example_cn: "执行董事会将做出最终决定。" },
+      { word: "efficient", phonetic: "/ɪˈfɪʃnt/", pos: "adj.", frequency: "考频109次", definition_cn: "效率高的", definition_en: "doing something well and thoroughly with no waste of time, money, or energy", example_en: "Solar panels are an efficient way to generate electricity.", example_cn: "太阳能电池板是一种高效的发电方式。" },
+      { word: "canal", phonetic: "/kəˈnæl/", pos: "n.", frequency: "考频108次", definition_cn: "运河；沟渠", definition_en: "a long straight passage dug in the ground and filled with water for boats to travel along", example_en: "The Suez Canal is a vital shipping route.", example_cn: "苏伊士运河是一条重要的航运路线。" },
+      { word: "circumstance", phonetic: "/ˈsɜːkəmstəns/", pos: "n.", frequency: "考频106次", definition_cn: "环境；条件", definition_en: "the conditions and facts that are connected with and affect a situation", example_en: "Under no circumstances should you give out your password.", example_cn: "在任何情况下都不应该透露你的密码。" },
+      { word: "constant", phonetic: "/ˈkɒnstənt/", pos: "adj.", frequency: "考频105次", definition_cn: "不断的；经常发生的", definition_en: "happening all the time or repeatedly", example_en: "The machine requires constant maintenance.", example_cn: "这台机器需要持续维护。" },
+      { word: "endanger", phonetic: "/ɪnˈdeɪndʒə(r)/", pos: "v.", frequency: "考频104次", definition_cn: "危及；使陷入危险", definition_en: "to put somebody/something in a situation in which they could be harmed or damaged", example_en: "Poaching continues to endanger the survival of rhinos.", example_cn: "偷猎继续危及犀牛的生存。" },
+      { word: "seminar", phonetic: "/ˈsemɪnɑː(r)/", pos: "n.", frequency: "考频100次", definition_cn: "研讨会", definition_en: "a class at a university when a small group of students and a teacher discuss a particular topic", example_en: "I attended a very useful seminar on time management.", example_cn: "我参加了一个非常有用的时间管理研讨会。" },
+      { word: "proposal", phonetic: "/prəˈpəʊzl/", pos: "n.", frequency: "考频98次", definition_cn: "建议；提案", definition_en: "a formal suggestion or plan", example_en: "The committee rejected the proposal to build a new car park.", example_cn: "委员会拒绝了修建新停车场的提案。" },
+      { word: "authority", phonetic: "/ɔːˈθɒrəti/", pos: "n.", frequency: "考频97次", definition_cn: "专家；权力", definition_en: "the power to give orders to people; a person with special knowledge", example_en: "You need to get permission from the local planning authority.", example_cn: "您需要获得地方规划部门的许可。" },
+      { word: "colleague", phonetic: "/ˈkɒliːɡ/", pos: "n.", frequency: "考频96次", definition_cn: "同事", definition_en: "a person that you work with, especially in a profession or a business", example_en: "I'm going for lunch with a colleague.", example_cn: "我要和一位同事去吃午餐。" },
+      { word: "charity", phonetic: "/ˈtʃærəti/", pos: "n.", frequency: "考频94次", definition_cn: "慈善机构", definition_en: "an organization for helping people in need", example_en: "She does a lot of work for a local charity.", example_cn: "她为当地一家慈善机构做了大量工作。" },
+      { word: "phase", phonetic: "/feɪz/", pos: "n.", frequency: "考频92次", definition_cn: "阶段；时期", definition_en: "a stage in a process of change or development", example_en: "The project is now in its final phase.", example_cn: "该项目现在处于最后阶段。" },
+      { word: "reveal", phonetic: "/rɪˈviːl/", pos: "v.", frequency: "考频92次", definition_cn: "显示；揭露", definition_en: "to make something known to somebody", example_en: "The survey revealed some surprising results.", example_cn: "调查揭示了一些令人惊讶的结果。" },
+      { word: "sediment", phonetic: "/ˈsedɪmənt/", pos: "n.", frequency: "考频91次", definition_cn: "沉淀物", definition_en: "the solid material that settles at the bottom of a liquid", example_en: "The river carries sediment downstream, which can form deltas.", example_cn: "河流将沉积物带到下游，这些沉积物可以形成三角洲。" },
+      { word: "emotion", phonetic: "/ɪˈməʊʃn/", pos: "n.", frequency: "考频91次", definition_cn: "情绪；情感", definition_en: "a strong feeling such as love, fear or anger", example_en: "Music has the power to evoke strong emotions.", example_cn: "音乐有唤起强烈情感的力量。" },
+      { word: "launch", phonetic: "/lɔːntʃ/", pos: "v.", frequency: "考频91次", definition_cn: "发起；发动", definition_en: "to start an activity, especially an organized one", example_en: "The company plans to launch a new product next month.", example_cn: "该公司计划下个月推出一款新产品。" },
+      { word: "generate", phonetic: "/ˈdʒenəreɪt/", pos: "v.", frequency: "考频90次", definition_cn: "产生；造成", definition_en: "to produce or create something", example_en: "Wind turbines generate electricity without producing pollution.", example_cn: "风力涡轮机发电而不产生污染。" },
+      { word: "artificial", phonetic: "/ˌɑːtɪˈfɪʃl/", pos: "adj.", frequency: "考频88次", definition_cn: "人工的；智能的", definition_en: "made or produced to copy something natural; not real", example_en: "Artificial intelligence is transforming many industries.", example_cn: "人工智能正在改变许多行业。" },
+      { word: "contrast", phonetic: "/ˈkɒntrɑːst/", pos: "v./n.", frequency: "考频87次", definition_cn: "对比；对照", definition_en: "to compare two things in order to show the differences between them", example_en: "In contrast to last year, profits have fallen sharply.", example_cn: "与去年相比，利润大幅下降。" },
+      { word: "repeat", phonetic: "/rɪˈpiːt/", pos: "v.", frequency: "考频85次", definition_cn: "重复", definition_en: "to say or write something again or more than once", example_en: "Could you repeat that, please?", example_cn: "您能重复一遍吗？" },
+      { word: "branch", phonetic: "/brɑːntʃ/", pos: "n.", frequency: "考频83次", definition_cn: "分支", definition_en: "a local office or shop belonging to a large company or organization", example_en: "The bank has opened a new branch in the suburbs.", example_cn: "该银行在郊区开设了一家新分行。" },
+      { word: "expand", phonetic: "/ɪkˈspænd/", pos: "v.", frequency: "考频81次", definition_cn: "扩大；扩张", definition_en: "to become greater in size, number or importance", example_en: "The company hopes to expand its operations into Asia.", example_cn: "该公司希望将其业务扩展到亚洲。" },
+      { word: "pest", phonetic: "/pest/", pos: "n.", frequency: "考频79次", definition_cn: "害虫；讨厌的人", definition_en: "an insect or animal that destroys plants, food, etc.", example_en: "Farmers use various methods to control pests.", example_cn: "农民使用各种方法来控制害虫。" },
+      { word: "cure", phonetic: "/kjʊə(r)/", pos: "v.", frequency: "考频77次", definition_cn: "治愈；矫正", definition_en: "to make an illness or medical condition go away", example_en: "Scientists are still searching for a cure for the common cold.", example_cn: "科学家仍在寻找治愈普通感冒的方法。" },
+      { word: "engage", phonetic: "/ɪnˈɡeɪdʒ/", pos: "v.", frequency: "考频76次", definition_cn: "使从事于", definition_en: "to succeed in attracting and keeping somebody's attention and interest", example_en: "The teacher tried to engage all students in the discussion.", example_cn: "老师试图让所有学生都参与到讨论中来。" },
+      { word: "expose", phonetic: "/ɪkˈspəʊz/", pos: "v.", frequency: "考频74次", definition_cn: "使遭受；暴露", definition_en: "to show something that is usually hidden; to put somebody in a situation where they are not protected", example_en: "Children should not be exposed to violent images.", example_cn: "儿童不应接触暴力图像。" },
+      { word: "capture", phonetic: "/ˈkæptʃə(r)/", pos: "v.", frequency: "考频73次", definition_cn: "捕获；战俘", definition_en: "to catch a person or an animal and keep them as a prisoner", example_en: "The photograph captures the beauty of the sunset perfectly.", example_cn: "这张照片完美地捕捉了日落之美。" },
+      { word: "cargo", phonetic: "/ˈkɑːɡəʊ/", pos: "n.", frequency: "考频72次", definition_cn: "货物", definition_en: "the goods that are being carried in a ship or plane", example_en: "The ship was carrying a valuable cargo of spices.", example_cn: "这艘船载有贵重的香料货物。" },
+      { word: "compound", phonetic: "/ˈkɒmpaʊnd/", pos: "n.", frequency: "考频68次", definition_cn: "混合物", definition_en: "a thing consisting of two or more separate things combined together", example_en: "Water is a compound of hydrogen and oxygen.", example_cn: "水是氢和氧的化合物。" },
+      { word: "vertical", phonetic: "/ˈvɜːtɪkl/", pos: "adj.", frequency: "考频68次", definition_cn: "垂直的", definition_en: "going straight up or down from a level surface", example_en: "The cliff was almost vertical.", example_cn: "悬崖几乎是垂直的。" },
+      { word: "span", phonetic: "/spæn/", pos: "n.", frequency: "考频66次", definition_cn: "间距；跨度", definition_en: "the length of time that something lasts; the width of something from one side to the other", example_en: "The bridge has a span of over two kilometers.", example_cn: "这座桥的跨度超过两公里。" },
+      { word: "quantity", phonetic: "/ˈkwɒntəti/", pos: "n.", frequency: "考频65次", definition_cn: "数量", definition_en: "an amount or a number of something", example_en: "We import a large quantity of coffee beans each year.", example_cn: "我们每年进口大量咖啡豆。" },
+      { word: "debate", phonetic: "/dɪˈbeɪt/", pos: "n./v.", frequency: "考频62次", definition_cn: "辩论；讨论", definition_en: "a formal discussion of an issue; to discuss something formally", example_en: "There has been much debate about the issue of climate change.", example_cn: "关于气候变化问题已经有很多辩论。" },
+      { word: "grant", phonetic: "/ɡrɑːnt/", pos: "v.", frequency: "考频61次", definition_cn: "答应给予", definition_en: "to agree to give somebody what they ask for", example_en: "The university granted him a full scholarship.", example_cn: "大学授予他全额奖学金。" },
+      { word: "applicant", phonetic: "/ˈæplɪkənt/", pos: "n.", frequency: "考频60次", definition_cn: "申请人", definition_en: "a person who makes a formal request for something", example_en: "There were over a hundred applicants for the position.", example_cn: "这个职位有一百多名申请者。" },
+      { word: "cater", phonetic: "/ˈkeɪtə(r)/", pos: "v.", frequency: "考频59次", definition_cn: "迎合；满足需要", definition_en: "to provide the things that a particular person or situation needs or wants", example_en: "The hotel caters mainly to business travelers.", example_cn: "这家酒店主要迎合商务旅行者的需求。" },
+      { word: "casual", phonetic: "/ˈkæʒuəl/", pos: "adj.", frequency: "考频58次", definition_cn: "漫不经心的；偶然的", definition_en: "not formal; not showing much care or thought", example_en: "The dress code for the party is casual.", example_cn: "派对着装要求是休闲装。" },
+      { word: "mould", phonetic: "/məʊld/", pos: "n./v.", frequency: "考频57次", definition_cn: "n. 模具；v. 铸造", definition_en: "(n.) a container that you pour a liquid into. (v.) to shape a soft substance into a particular form", example_en: "Bread can go mouldy if kept in a damp place.", example_cn: "如果放在潮湿的地方，面包会发霉。" },
+      { word: "therapy", phonetic: "/ˈθerəpi/", pos: "n.", frequency: "考频56次", definition_cn: "治疗；疗法", definition_en: "the treatment of a physical problem or an illness", example_en: "Music therapy can be beneficial for patients with dementia.", example_cn: "音乐疗法对痴呆症患者可能有益。" },
+      { word: "psychological", phonetic: "/ˌsaɪkəˈlɒdʒɪkl/", pos: "adj.", frequency: "考频56次", definition_cn: "心理的", definition_en: "connected with a person's mind and the way in which it works", example_en: "The accident had a profound psychological impact on the survivors.", example_cn: "这次事故对幸存者产生了深远的心理影响。" },
+      { word: "ingredient", phonetic: "/ɪnˈɡriːdiənt/", pos: "n.", frequency: "考频55次", definition_cn: "部分；配料", definition_en: "one of the things from which something is made", example_en: "The secret ingredient in the sauce is a touch of honey.", example_cn: "这种酱汁的秘密成分是少许蜂蜜。" },
+      { word: "core", phonetic: "/kɔː(r)/", pos: "n.", frequency: "考频54次", definition_cn: "核心", definition_en: "the most important or central part of something", example_en: "The core of the problem lies in poor communication.", example_cn: "问题的核心在于沟通不畅。" },
+      { word: "descend", phonetic: "/dɪˈsend/", pos: "v.", frequency: "考频53次", definition_cn: "下降", definition_en: "to come or go down from a higher to a lower level", example_en: "The plane began to descend for landing.", example_cn: "飞机开始下降准备着陆。" },
+      { word: "indigenous", phonetic: "/ɪnˈdɪdʒənəs/", pos: "adj.", frequency: "考频52次", definition_cn: "土生土长的", definition_en: "belonging to a particular place rather than coming to it from somewhere else", example_en: "The museum has a collection of indigenous art from the region.", example_cn: "该博物馆收藏了该地区的本土艺术品。" },
+      { word: "couple", phonetic: "/ˈkʌpl/", pos: "n./v.", frequency: "考频51次", definition_cn: "n. 一对；v. 结合", definition_en: "(n.) two people or things. (v.) to join or combine two things", example_en: "I'll be away for a couple of days.", example_cn: "我要离开几天。" },
+      { word: "architect", phonetic: "/ˈɑːkɪtekt/", pos: "n.", frequency: "考频50次", definition_cn: "建筑师", definition_en: "a person whose job is designing buildings", example_en: "The architect designed a building that blends with its surroundings.", example_cn: "建筑师设计了一座与周围环境融为一体的建筑。" },
+      { word: "discipline", phonetic: "/ˈdɪsəplɪn/", pos: "n.", frequency: "考频49次", definition_cn: "科目；训练", definition_en: "a particular area of knowledge or study; the practice of training people to obey rules", example_en: "Mathematics is a fundamental academic discipline.", example_cn: "数学是一门基础的学科。" },
+      { word: "emphasise", phonetic: "/ˈemfəsaɪz/", pos: "v.", frequency: "考频49次", definition_cn: "加强；强调", definition_en: "to give special importance to something", example_en: "The report emphasises the importance of early childhood education.", example_cn: "报告强调了早期儿童教育的重要性。" },
+      { word: "exhibit", phonetic: "/ɪɡˈzɪbɪt/", pos: "n.", frequency: "考频48次", definition_cn: "陈列；展示品", definition_en: "an object or a collection of objects put in a public place", example_en: "The museum has a new exhibit on ancient Egyptian history.", example_cn: "博物馆有一个关于古埃及历史的新展品。" },
+      { word: "trail", phonetic: "/treɪl/", pos: "n.", frequency: "考频47次", definition_cn: "小径；痕迹", definition_en: "a path through the countryside; a series of marks left by something as it moves", example_en: "We followed a narrow trail through the forest.", example_cn: "我们沿着一条狭窄的小径穿过森林。" },
+      { word: "fragile", phonetic: "/ˈfrædʒaɪl/", pos: "adj.", frequency: "考频46次", definition_cn: "易碎的；脆弱的", definition_en: "easily broken or damaged", example_en: "This vase is very fragile – please handle it with care.", example_cn: "这个花瓶非常易碎——请小心轻放。" },
+      { word: "internal", phonetic: "/ɪnˈtɜːnl/", pos: "adj.", frequency: "考频45次", definition_cn: "国内的；内部的", definition_en: "connected with the inside of something; happening or existing within a country", example_en: "The company is conducting an internal investigation.", example_cn: "公司正在进行内部调查。" },
+      { word: "accurate", phonetic: "/ˈækjərət/", pos: "adj.", frequency: "考频44次", definition_cn: "精确的；正确的", definition_en: "correct and true in every detail", example_en: "It is important to provide accurate information in your application.", example_cn: "在申请中提供准确的信息很重要。" },
+      { word: "dynamic", phonetic: "/daɪˈnæmɪk/", pos: "adj.", frequency: "考频44次", definition_cn: "动态的；充满活力的", definition_en: "always changing and making progress; having a lot of energy", example_en: "The city has a dynamic and multicultural atmosphere.", example_cn: "这座城市有一种充满活力和多元文化的氛围。" },
+      { word: "frame", phonetic: "/freɪm/", pos: "n.", frequency: "考频44次", definition_cn: "框架；构架", definition_en: "a strong border or structure that holds a picture, door, etc. in position", example_en: "The photograph was in a silver frame.", example_cn: "照片镶在一个银相框里。" },
+      { word: "layer", phonetic: "/ˈleɪə(r)/", pos: "n.", frequency: "考频44次", definition_cn: "层", definition_en: "a quantity or thickness of something that lies over a surface or between surfaces", example_en: "The cake has several layers of cream and sponge.", example_cn: "这个蛋糕有好几层奶油和海绵蛋糕。" },
+      { word: "residence", phonetic: "/ˈrezɪdəns/", pos: "n.", frequency: "考频44次", definition_cn: "住处；宅", definition_en: "a house, especially a large or impressive one; the state of living in a particular place", example_en: "This is his official residence as the ambassador.", example_cn: "这是他作为大使的官邸。" },
+      { word: "modify", phonetic: "/ˈmɒdɪfaɪ/", pos: "v.", frequency: "考频44次", definition_cn: "修改；修订", definition_en: "to change something slightly, especially to make it more suitable", example_en: "The design had to be modified to meet safety standards.", example_cn: "设计不得不进行修改以满足安全标准。" },
+      { word: "vegetation", phonetic: "/ˌvedʒəˈteɪʃn/", pos: "n.", frequency: "考频44次", definition_cn: "植物；草木", definition_en: "plants in general, especially the plants that are found in a particular area", example_en: "The island is covered in dense tropical vegetation.", example_cn: "这个岛屿覆盖着茂密的热带植被。" },
+      { word: "mortality", phonetic: "/mɔːˈtæləti/", pos: "n.", frequency: "考频44次", definition_cn: "死亡率", definition_en: "the number of deaths in a particular situation or period of time", example_en: "Infant mortality rates have fallen significantly in recent decades.", example_cn: "近几十年来，婴儿死亡率已显著下降。" },
+      { word: "switch", phonetic: "/swɪtʃ/", pos: "v.", frequency: "考频44次", definition_cn: "转变；改变", definition_en: "to change or make something change from one thing to another", example_en: "Many households have switched to renewable energy sources.", example_cn: "许多家庭已改用可再生能源。" },
+      { word: "personnel", phonetic: "/ˌpɜːsəˈnel/", pos: "n.", frequency: "考频43次", definition_cn: "职员；全体人员", definition_en: "the people who work for an organization or one of the armed forces", example_en: "All personnel must attend the safety briefing.", example_cn: "所有人员必须参加安全简报会。" },
+      { word: "degradation", phonetic: "/ˌdeɡrəˈdeɪʃn/", pos: "n.", frequency: "考频43次", definition_cn: "恶化；退化", definition_en: "the process of something being damaged or made worse", example_en: "Soil degradation is a serious problem for farmers.", example_cn: "土壤退化对农民来说是一个严重的问题。" },
+      { word: "carve", phonetic: "/kɑːv/", pos: "v.", frequency: "考频42次", definition_cn: "雕刻；切开", definition_en: "to make objects, patterns, etc. by cutting away material from wood or stone", example_en: "The statue was carved from a single block of marble.", example_cn: "这座雕像是由一整块大理石雕刻而成。" },
+      { word: "element", phonetic: "/ˈelɪmənt/", pos: "n.", frequency: "考频41次", definition_cn: "元素", definition_en: "a necessary or typical part of something; a simple chemical substance", example_en: "There is an element of risk in any investment.", example_cn: "任何投资都存在风险因素。" },
+      { word: "remote", phonetic: "/rɪˈməʊt/", pos: "adj.", frequency: "考频40次", definition_cn: "偏远的；远程的", definition_en: "far away from places where other people live; located far away", example_en: "They live in a remote village in the mountains.", example_cn: "他们住在山区一个偏远的村庄里。" },
+      { word: "brochure", phonetic: "/ˈbrəʊʃə(r)/", pos: "n.", frequency: "考频39次", definition_cn: "小册子；指南", definition_en: "a small magazine or book containing pictures and information about something", example_en: "You can pick up a brochure at the tourist information centre.", example_cn: "您可以在旅游信息中心取阅一本小册子。" },
+      { word: "dramatic", phonetic: "/drəˈmætɪk/", pos: "adj.", frequency: "考频38次", definition_cn: "令人吃惊的；巨大的", definition_en: "sudden, very great and often surprising; exciting and impressive", example_en: "There has been a dramatic increase in the use of social media.", example_cn: "社交媒体的使用出现了急剧增长。" },
+      { word: "fancy", phonetic: "/ˈfænsi/", pos: "adj.", frequency: "考频38次", definition_cn: "优质的；奢华的", definition_en: "expensive or connected with an expensive way of life; not plain or ordinary", example_en: "They stayed in a fancy hotel overlooking the beach.", example_cn: "他们住在一家俯瞰海滩的豪华酒店。" },
+      { word: "settler", phonetic: "/ˈsetlə(r)/", pos: "n.", frequency: "考频37次", definition_cn: "移民；殖民者", definition_en: "a person who goes to live in a new country or region", example_en: "Early European settlers faced many hardships.", example_cn: "早期的欧洲移民面临许多困难。" },
+      { word: "contemporary", phonetic: "/kənˈtemprəri/", pos: "adj.", frequency: "考频36次", definition_cn: "当代的", definition_en: "belonging to the present time; modern", example_en: "The gallery specialises in contemporary art.", example_cn: "这家画廊专营当代艺术。" },
+      { word: "integrate", phonetic: "/ˈɪntɪɡreɪt/", pos: "v.", frequency: "考频36次", definition_cn: "融合；相结合", definition_en: "to combine two or more things so that they work together", example_en: "The new students quickly integrated into school life.", example_cn: "新生们很快融入了学校生活。" },
+      { word: "resemble", phonetic: "/rɪˈzembl/", pos: "v.", frequency: "考频35次", definition_cn: "相像；类似", definition_en: "to look like or be similar to another person or thing", example_en: "The child closely resembles his father.", example_cn: "这个孩子长得很像他的父亲。" },
+      { word: "module", phonetic: "/ˈmɒdjuːl/", pos: "n.", frequency: "考频34次", definition_cn: "模块；组件", definition_en: "one of a set of separate parts that form a complete whole", example_en: "The course consists of four core modules.", example_cn: "该课程由四个核心单元组成。" },
+      { word: "senior", phonetic: "/ˈsiːniə(r)/", pos: "adj./n.", frequency: "考频33次", definition_cn: "adj. 级别较高的；n. 年长", definition_en: "(adj.) high in rank or status. (n.) a person who is older than somebody else", example_en: "She holds a senior position in the company.", example_cn: "她在公司担任高级职位。" },
+      { word: "dissertation", phonetic: "/ˌdɪsəˈteɪʃn/", pos: "n.", frequency: "考频32次", definition_cn: "学位论文", definition_en: "a long piece of writing on a particular subject, especially for a university degree", example_en: "He is currently writing his PhD dissertation.", example_cn: "他目前正在撰写他的博士学位论文。" },
+      { word: "adventure", phonetic: "/ədˈventʃə(r)/", pos: "n.", frequency: "考频32次", definition_cn: "冒险", definition_en: "an unusual, exciting or dangerous experience", example_en: "They went on a sailing adventure around the coast.", example_cn: "他们进行了一次环海岸的航海冒险。" },
+      { word: "fiction", phonetic: "/ˈfɪkʃn/", pos: "n.", frequency: "考频32次", definition_cn: "小说；想象", definition_en: "a type of literature that describes imaginary people and events", example_en: "I prefer reading non-fiction to novels.", example_cn: "比起小说，我更喜欢读非虚构作品。" },
+      { word: "cultivate", phonetic: "/ˈkʌltɪveɪt/", pos: "v.", frequency: "考频32次", definition_cn: "种植；栽培", definition_en: "to prepare and use land for growing plants or crops", example_en: "Farmers cultivate the land to grow crops.", example_cn: "农民耕种土地以种植农作物。" },
+      { word: "spectacular", phonetic: "/spekˈtækjələ(r)/", pos: "adj.", frequency: "考频32次", definition_cn: "壮观的；引人注目的", definition_en: "very impressive", example_en: "We watched a spectacular sunset from the hilltop.", example_cn: "我们在山顶观赏了壮丽的日落。" },
+      { word: "insight", phonetic: "/ˈɪnsaɪt/", pos: "n.", frequency: "考频31次", definition_cn: "见解；眼光", definition_en: "an understanding of what something is like", example_en: "The book provides valuable insights into human nature.", example_cn: "这本书提供了关于人性的宝贵见解。" },
+      { word: "assign", phonetic: "/əˈsaɪn/", pos: "v.", frequency: "考频31次", definition_cn: "指定；分配", definition_en: "to give somebody something that they can use, or some work or responsibility", example_en: "The teacher will assign a different topic to each student.", example_cn: "老师会给每个学生分配一个不同的主题。" },
+      { word: "code", phonetic: "/kəʊd/", pos: "n.", frequency: "考频30次", definition_cn: "道德准则；编码", definition_en: "a set of moral principles or rules of behavior; a system of computer programming instructions", example_en: "All employees must adhere to a strict dress code.", example_cn: "所有员工必须遵守严格的着装规定。" },
+      { word: "column", phonetic: "/ˈkɒləm/", pos: "n.", frequency: "考频30次", definition_cn: "柱；专栏", definition_en: "a tall, solid, vertical post; one of the vertical sections of a printed page", example_en: "The data is presented in the third column of the table.", example_cn: "数据呈现在表格的第三列。" },
+      { word: "commission", phonetic: "/kəˈmɪʃn/", pos: "n.", frequency: "考频30次", definition_cn: "委员会；佣金", definition_en: "an official group of people who have been given responsibility to control something", example_en: "The government set up a commission to investigate the accident.", example_cn: "政府成立了一个委员会来调查这次事故。" },
+      { word: "conflict", phonetic: "/ˈkɒnflɪkt/", pos: "n./v.", frequency: "考频30次", definition_cn: "冲突；争执", definition_en: "a situation in which people, groups or countries are involved in serious disagreement", example_en: "There is often a conflict between work and family life.", example_cn: "工作和家庭生活之间经常存在冲突。" },
+      { word: "eliminate", phonetic: "/ɪˈlɪmɪneɪt/", pos: "v.", frequency: "考频29次", definition_cn: "排除；除去", definition_en: "to remove or get rid of something/somebody", example_en: "The new software aims to eliminate errors in the system.", example_cn: "新软件旨在消除系统中的错误。" },
+      { word: "convince", phonetic: "/kənˈvɪns/", pos: "v.", frequency: "考频29次", definition_cn: "使确信", definition_en: "to make somebody/yourself believe that something is true", example_en: "I tried to convince him to change his mind, but he refused.", example_cn: "我试图说服他改变主意，但他拒绝了。" },
+      { word: "sculpture", phonetic: "/ˈskʌlptʃə(r)/", pos: "n.", frequency: "考频28次", definition_cn: "雕塑品", definition_en: "a work of art that is a solid figure made by carving or shaping wood, stone, etc.", example_en: "There is a beautiful marble sculpture in the town square.", example_cn: "镇广场上有一座漂亮的大理石雕塑。" },
+      { word: "forge", phonetic: "/fɔːdʒ/", pos: "v.", frequency: "考频27次", definition_cn: "伪造；制造", definition_en: "to put a lot of effort into making something successful or strong", example_en: "They managed to forge a strong friendship during the trip.", example_cn: "他们在旅途中建立起了牢固的友谊。" },
+      { word: "marine", phonetic: "/məˈriːn/", pos: "adj.", frequency: "考频27次", definition_cn: "海事的", definition_en: "connected with the sea and the creatures and plants that live there", example_en: "Marine biology is the study of life in the oceans.", example_cn: "海洋生物学是研究海洋生命的学科。" },
+      { word: "consult", phonetic: "/kənˈsʌlt/", pos: "v.", frequency: "考频26次", definition_cn: "查阅；咨询", definition_en: "to go to somebody for information or advice", example_en: "You should consult a doctor if the symptoms persist.", example_cn: "如果症状持续，你应该咨询医生。" },
+      { word: "rival", phonetic: "/ˈraɪvl/", pos: "n.", frequency: "考频25次", definition_cn: "竞争对手", definition_en: "a person, company, or thing that competes with another in sport, business, etc.", example_en: "The two companies are fierce rivals in the smartphone market.", example_cn: "这两家公司是智能手机市场上激烈的竞争对手。" },
+      { word: "intense", phonetic: "/ɪnˈtens/", pos: "adj.", frequency: "考频24次", definition_cn: "强烈的；剧烈的", definition_en: "very great, very strong; serious and often involving a lot of action", example_en: "The competition for university places is very intense.", example_cn: "大学入学名额的竞争非常激烈。" },
+      { word: "interact", phonetic: "/ˌɪntərˈækt/", pos: "v.", frequency: "考频23次", definition_cn: "相互作用", definition_en: "to communicate with somebody, especially while you work or spend time with them", example_en: "Children learn by interacting with their environment.", example_cn: "儿童通过与环境的互动来学习。" },
+      { word: "stem", phonetic: "/stem/", pos: "n.", frequency: "考频22次", definition_cn: "茎；干", definition_en: "the main long thin part of a plant above the ground from which the leaves grow", example_en: "The stem of the plant was thick and woody.", example_cn: "这种植物的茎又粗又木质化。" },
+      { word: "voyage", phonetic: "/ˈvɔɪɪdʒ/", pos: "n.", frequency: "考频22次", definition_cn: "航行；航海", definition_en: "a long journey, especially by sea or in space", example_en: "Darwin's voyage on the Beagle was crucial to his theory.", example_cn: "达尔文在小猎犬号上的航行对他的理论至关重要。" },
+      { word: "diploma", phonetic: "/dɪˈpləʊmə/", pos: "n.", frequency: "考频22次", definition_cn: "毕业文凭", definition_en: "a document given by a college or university to show that you have passed an exam", example_en: "After completing the course, you will receive a diploma.", example_cn: "完成课程后，您将获得一份文凭。" },
+      { word: "millennium", phonetic: "/mɪˈleniəm/", pos: "n.", frequency: "考频22次", definition_cn: "一千年", definition_en: "a period of 1,000 years, especially as calculated before or after the birth of Christ", example_en: "The city celebrated the new millennium with a huge fireworks display.", example_cn: "这座城市以盛大的焰火表演庆祝新千年的到来。" },
+      { word: "regulate", phonetic: "/ˈreɡjuleɪt/", pos: "v.", frequency: "考频21次", definition_cn: "调节；调整", definition_en: "to control something by means of rules", example_en: "Governments need to regulate the use of pesticides.", example_cn: "政府需要规范农药的使用。" },
+      { word: "removal", phonetic: "/rɪˈmuːvl/", pos: "n.", frequency: "考频21次", definition_cn: "移走；脱掉", definition_en: "the act of taking somebody/something away from a particular place", example_en: "The removal of the old furniture took all morning.", example_cn: "搬走旧家具用了一整个上午。" },
+      { word: "destination", phonetic: "/ˌdestɪˈneɪʃn/", pos: "n.", frequency: "考频21次", definition_cn: "目的地", definition_en: "a place to which somebody/something is going or being sent", example_en: "Our final destination is Sydney.", example_cn: "我们的最终目的地是悉尼。" },
+      { word: "exceed", phonetic: "/ɪkˈsiːd/", pos: "v.", frequency: "考频21次", definition_cn: "超过；超越", definition_en: "to be greater than a particular number or amount", example_en: "Costs must not exceed the allocated budget.", example_cn: "成本不得超过分配的预算。" },
+      { word: "reverse", phonetic: "/rɪˈvɜːs/", pos: "adj.", frequency: "考频21次", definition_cn: "相反的", definition_en: "opposite to what is usual or to what has just been stated", example_en: "The government hopes to reverse the decline in manufacturing.", example_cn: "政府希望扭转制造业的衰退。" },
+      { word: "shallow", phonetic: "/ˈʃæləʊ/", pos: "adj.", frequency: "考频20次", definition_cn: "浅的；浅薄的", definition_en: "not having much distance between the top or surface and the bottom", example_en: "The water near the shore is quite shallow.", example_cn: "靠近岸边的水很浅。" },
+      { word: "witness", phonetic: "/ˈwɪtnəs/", pos: "n.", frequency: "考频19次", definition_cn: "目击者；证人", definition_en: "a person who sees something happen and is able to describe it", example_en: "Police are appealing for witnesses to the accident.", example_cn: "警方正在呼吁事故的目击者。" },
+      { word: "intelligent", phonetic: "/ɪnˈtelɪdʒənt/", pos: "adj.", frequency: "考频19次", definition_cn: "有才智的", definition_en: "good at learning, understanding and thinking in a logical way", example_en: "Dolphins are highly intelligent animals.", example_cn: "海豚是非常聪明的动物。" },
+      { word: "encode", phonetic: "/ɪnˈkəʊd/", pos: "v.", frequency: "考频18次", definition_cn: "编码", definition_en: "to change information into a form that can be processed by a computer", example_en: "Our memories are encoded in the brain in complex ways.", example_cn: "我们的记忆以复杂的方式编码在大脑中。" },
+      { word: "replicate", phonetic: "/ˈreplɪkeɪt/", pos: "v.", frequency: "考频18次", definition_cn: "复制", definition_en: "to copy something exactly", example_en: "Scientists have been unable to replicate the results of the experiment.", example_cn: "科学家们一直无法复制该实验的结果。" },
+      { word: "package", phonetic: "/ˈpækɪdʒ/", pos: "n.", frequency: "考频17次", definition_cn: "包装", definition_en: "a set of proposals or items offered or agreed as a whole", example_en: "The software comes in a complete package with full support.", example_cn: "该软件以完整的套件形式提供，并提供全面支持。" },
+      { word: "mineral", phonetic: "/ˈmɪnərəl/", pos: "n.", frequency: "考频17次", definition_cn: "矿物质", definition_en: "a substance that is naturally present in the earth", example_en: "The water is rich in essential minerals.", example_cn: "这种水富含人体必需的矿物质。" },
+      { word: "yield", phonetic: "/jiːld/", pos: "v.", frequency: "考频16次", definition_cn: "产出；产额", definition_en: "to produce or provide something, for example a profit, result or crop", example_en: "The investment yielded a high return.", example_cn: "这项投资产生了很高的回报。" },
+      { word: "pilot", phonetic: "/ˈpaɪlət/", pos: "adj.", frequency: "考频15次", definition_cn: "试点的；试验性的", definition_en: "done on a small scale in order to see if something is successful enough to do on a large scale", example_en: "The company is running a pilot scheme in three cities.", example_cn: "该公司正在三个城市运行一个试点计划。" },
+      { word: "landscape", phonetic: "/ˈlændskeɪp/", pos: "n.", frequency: "考频15次", definition_cn: "风景；局面", definition_en: "everything you can see when you look across a large area of land", example_en: "The landscape changed dramatically as we drove into the mountains.", example_cn: "当我们驶入山区时，景色发生了巨大的变化。" },
+      { word: "drought", phonetic: "/draʊt/", pos: "n.", frequency: "考频14次", definition_cn: "干旱；旱灾", definition_en: "a long period of time when there is little or no rain", example_en: "The region has been suffering from a severe drought.", example_cn: "该地区一直遭受严重干旱。" },
+      { word: "perceive", phonetic: "/pəˈsiːv/", pos: "v.", frequency: "考频14次", definition_cn: "察觉；意识到", definition_en: "to notice or become aware of something", example_en: "How we perceive colour can be influenced by culture.", example_cn: "我们如何感知颜色会受到文化的影响。" },
+      { word: "gross", phonetic: "/ɡrəʊs/", pos: "adj.", frequency: "考频14次", definition_cn: "总的；恶心的", definition_en: "being the total amount of something before anything is taken away", example_en: "The gross weight of the package is 5kg.", example_cn: "包裹的总重量是5公斤。" },
+      { word: "extraordinary", phonetic: "/ɪkˈstrɔːdnri/", pos: "adj.", frequency: "考频13次", definition_cn: "非常地；不同寻常的", definition_en: "unexpected, surprising or strange; not normal or ordinary", example_en: "She showed extraordinary courage in the face of danger.", example_cn: "她在危险面前表现出了非凡的勇气。" },
+      { word: "slide", phonetic: "/slaɪd/", pos: "v.", frequency: "考频13次", definition_cn: "滑动；滑行", definition_en: "to move easily over a smooth or wet surface", example_en: "The car slid on the icy road.", example_cn: "汽车在结冰的路面上打滑了。" },
+      { word: "load", phonetic: "/ləʊd/", pos: "v.", frequency: "考频13次", definition_cn: "负荷；下载", definition_en: "to put a large quantity of something onto or into something", example_en: "It takes a while to load the software onto your computer.", example_cn: "将软件加载到您的电脑上需要一些时间。" },
+      { word: "shelter", phonetic: "/ˈʃeltə(r)/", pos: "n.", frequency: "考频13次", definition_cn: "掩蔽；避难所", definition_en: "the fact of having a place to live or stay; a structure built to give protection", example_en: "They sought shelter from the rain under a tree.", example_cn: "他们在一棵树下避雨。" },
+      { word: "substance", phonetic: "/ˈsʌbstəns/", pos: "n.", frequency: "考频13次", definition_cn: "物质；实质", definition_en: "a type of solid, liquid or gas; the most important part of something", example_en: "The substance of his argument was quite convincing.", example_cn: "他论点的实质相当有说服力。" },
+      { word: "screen", phonetic: "/skriːn/", pos: "v.", frequency: "考频13次", definition_cn: "放映；掩蔽", definition_en: "to test or examine somebody/something to find out if there is anything wrong", example_en: "All applicants are screened carefully before being offered a job.", example_cn: "所有申请者在获得工作机会前都经过仔细筛选。" },
+      { word: "fabric", phonetic: "/ˈfæbrɪk/", pos: "n.", frequency: "考频12次", definition_cn: "纺织品；结构", definition_en: "cloth used for making clothes; the basic structure of a society", example_en: "The fabric of society is being tested by these changes.", example_cn: "社会的结构正受到这些变化的考验。" },
+      { word: "skeleton", phonetic: "/ˈskelɪtn/", pos: "n.", frequency: "考频12次", definition_cn: "骨骼；骨架", definition_en: "the structure of bones that supports the body of a person or an animal", example_en: "They found the skeleton of a dinosaur.", example_cn: "他们发现了一具恐龙骨架。" },
+      { word: "draft", phonetic: "/drɑːft/", pos: "n.", frequency: "考频12次", definition_cn: "草稿；草图", definition_en: "a piece of writing or a plan that is not yet in its finished form", example_en: "I've written the first draft of my essay.", example_cn: "我已经写好了论文的初稿。" },
+      { word: "foundation", phonetic: "/faʊnˈdeɪʃn/", pos: "n.", frequency: "考频12次", definition_cn: "基础；基金", definition_en: "a principle or idea that something is based on; an organization that provides money", example_en: "A good education provides a solid foundation for future success.", example_cn: "良好的教育为未来的成功打下坚实的基础。" },
+      { word: "heritage", phonetic: "/ˈherɪtɪdʒ/", pos: "n.", frequency: "考频12次", definition_cn: "遗产", definition_en: "the history, traditions and qualities that a country has had for many years", example_en: "The city is proud of its rich cultural heritage.", example_cn: "这座城市为其丰富的文化遗产感到自豪。" },
+      { word: "potentially", phonetic: "/pəˈtenʃəli/", pos: "adv.", frequency: "考频12次", definition_cn: "潜在地", definition_en: "with the possibility of happening in the future, but not yet definitely", example_en: "The drug is potentially dangerous if misused.", example_cn: "如果滥用，这种药物可能有潜在危险。" },
+      { word: "monument", phonetic: "/ˈmɒnjumənt/", pos: "n.", frequency: "考频12次", definition_cn: "纪念碑；历史遗迹", definition_en: "a building, column, statue, etc. built to remind people of a famous person or event", example_en: "The ancient monument attracts thousands of visitors each year.", example_cn: "这座历史遗迹每年吸引成千上万的游客。" },
+      { word: "illiterate", phonetic: "/ɪˈlɪtərət/", pos: "adj.", frequency: "考频11次", definition_cn: "不识字的；文盲的", definition_en: "not knowing how to read or write", example_en: "A high proportion of the adult population remains functionally illiterate.", example_cn: "该地区有很大比例的成年人口仍是功能性文盲。" },
+      { word: "temporary", phonetic: "/ˈtemprəri/", pos: "adj.", frequency: "考频11次", definition_cn: "临时的；暂时的", definition_en: "lasting or intended to last or be used only for a short time", example_en: "The exhibition will be housed in a temporary structure.", example_cn: "展览将在一个临时建筑中举办，直到新博物馆建成。" },
+      { word: "priority", phonetic: "/praɪˈɒrəti/", pos: "n.", frequency: "考频11次", definition_cn: "优先权", definition_en: "something that you think is more important than other things", example_en: "Improving public transport should be the government's top priority.", example_cn: "改善公共交通应该是政府的首要任务。" },
+      { word: "transform", phonetic: "/trænsˈfɔːm/", pos: "v.", frequency: "考频10次", definition_cn: "改善；使转变", definition_en: "to change the form of something; to change in character or condition", example_en: "The invention of the smartphone has transformed the way we access information.", example_cn: "智能手机的发明改变了我们获取信息的方式。" },
+      { word: "salary", phonetic: "/ˈsæləri/", pos: "n.", frequency: "考频10次", definition_cn: "薪水；收入", definition_en: "money that employees receive for doing their job, usually paid every month", example_en: "The job offers a competitive salary and opportunities for career progression.", example_cn: "这份工作提供有竞争力的薪水和职业发展机会。" },
+      { word: "monopoly", phonetic: "/məˈnɒpəli/", pos: "n.", frequency: "考频9次", definition_cn: "垄断", definition_en: "the complete control of trade in particular goods or the supply of a particular service", example_en: "The company was broken up due to its monopoly in the telecommunications industry.", example_cn: "该公司因其在电信行业的垄断地位而被拆分。" },
+      { word: "territory", phonetic: "/ˈterətri/", pos: "n.", frequency: "考频9次", definition_cn: "领土；领域", definition_en: "land that is under the control of a particular country or ruler", example_en: "The birds sang loudly to defend their nesting territory.", example_cn: "鸟儿大声鸣叫以保卫它们的筑巢领地。" },
+      { word: "restore", phonetic: "/rɪˈstɔː(r)/", pos: "v.", frequency: "考频9次", definition_cn: "归还；修复", definition_en: "to bring back a situation or feeling that existed before", example_en: "A major project is underway to restore the historic city walls.", example_cn: "一项修复历史城墙的重大工程正在进行中。" },
+      { word: "perspective", phonetic: "/pəˈspektɪv/", pos: "n.", frequency: "考频9次", definition_cn: "前景；观点", definition_en: "a particular attitude towards something; a way of thinking about something", example_en: "Living abroad gives you a different perspective on your own culture.", example_cn: "在国外生活让你对自己的文化有了不同的视角。" },
+      { word: "prone", phonetic: "/prəʊn/", pos: "adj.", frequency: "考频9次", definition_cn: "易于做…", definition_en: "likely to suffer from something or to do something bad", example_en: "This area is prone to flooding during the rainy season.", example_cn: "这个地区在雨季容易发生洪水。" },
+      { word: "motivation", phonetic: "/ˌməʊtɪˈveɪʃn/", pos: "n.", frequency: "考频8次", definition_cn: "动机；激励", definition_en: "the reason why somebody does something or behaves in a particular way", example_en: "Intrinsic motivation is often more powerful than external rewards.", example_cn: "内在动机通常比外部奖励更强大。" },
+      { word: "schedule", phonetic: "/ˈʃedjuːl/", pos: "n.", frequency: "考频8次", definition_cn: "工作计划；日程安排", definition_en: "a plan that lists all the work that you have to do", example_en: "The project is running behind schedule due to unforeseen delays.", example_cn: "由于不可预见的延误，项目进度落后于计划。" },
+      { word: "nurture", phonetic: "/ˈnɜːtʃə(r)/", pos: "v.", frequency: "考频8次", definition_cn: "滋长；培育", definition_en: "to help somebody/something to develop and be successful", example_en: "Good schools nurture creativity as well as academic skills.", example_cn: "好学校既培养学术技能，也培养创造力。" },
+      { word: "weigh", phonetic: "/weɪ/", pos: "v.", frequency: "考频8次", definition_cn: "权衡；称重", definition_en: "to consider something carefully before making a decision", example_en: "You need to weigh the benefits against the potential risks.", example_cn: "你需要权衡利益与潜在风险。" },
+      { word: "tremendous", phonetic: "/trəˈmendəs/", pos: "adj.", frequency: "考频8次", definition_cn: "极大的；极好的", definition_en: "very great", example_en: "The new policy has had a tremendous impact on reducing air pollution.", example_cn: "新政策对减少空气污染产生了巨大的影响。" },
+      { word: "leaflet", phonetic: "/ˈliːflət/", pos: "n.", frequency: "考频7次", definition_cn: "传单；活页", definition_en: "a printed sheet of paper, usually folded, that is given free to advertise something", example_en: "We picked up a leaflet with details of all the local walks.", example_cn: "我们拿了一份详细介绍当地所有步行路线的宣传单。" },
+      { word: "wipe", phonetic: "/waɪp/", pos: "v.", frequency: "考频7次", definition_cn: "擦除；消灭", definition_en: "to remove something from a surface by rubbing it with a cloth", example_en: "A single disease could wipe out the entire crop.", example_cn: "一种疾病就可能毁掉整片庄稼。" },
+      { word: "venture", phonetic: "/ˈventʃə(r)/", pos: "n.", frequency: "考频6次", definition_cn: "冒险", definition_en: "a business project or activity, especially one that involves taking risks", example_en: "His latest business venture is an online tutoring platform.", example_cn: "他最新的商业冒险是一个在线辅导平台。" },
+      { word: "permission", phonetic: "/pəˈmɪʃn/", pos: "n.", frequency: "考频6次", definition_cn: "许可；允许", definition_en: "the act of allowing somebody to do something", example_en: "You must obtain written permission before quoting from the article.", example_cn: "引用文章前必须获得书面许可。" },
+      { word: "sketch", phonetic: "/sketʃ/", pos: "v.", frequency: "考频6次", definition_cn: "素描；概述", definition_en: "to make a quick, rough drawing of something", example_en: "The architect sketched the initial concept for the building.", example_cn: "建筑师勾勒出了这座建筑的初步概念。" },
+      { word: "temperate", phonetic: "/ˈtempərət/", pos: "adj.", frequency: "考频6次", definition_cn: "温带的；温和的", definition_en: "having a mild temperature without extremes of heat or cold", example_en: "The country enjoys a temperate climate with mild winters.", example_cn: "该国气候温和，冬季温暖。" },
+      { word: "plough", phonetic: "/plaʊ/", pos: "v.", frequency: "考频6次", definition_cn: "耕；犁", definition_en: "to turn over the soil with a plough so that seeds can be planted", example_en: "Farmers used to plough the fields with horses.", example_cn: "农民过去用马耕地。" },
+      { word: "vanished", phonetic: "/ˈvænɪʃt/", pos: "adj.", frequency: "考频6次", definition_cn: "消失了的", definition_en: "having disappeared completely and suddenly", example_en: "Many traditional skills have all but vanished in the modern era.", example_cn: "许多传统技能在现代几乎已经消失了。" }
+    ];
+
+    /* ===== State Variables ===== */
+    let currentUser = null;
+    let currentWordIndex = 0;
+    let isDefinitionVisible = false;
+    let reviewQueue = [];
+    let masteredCount = 0;
+
+    /* ===== LocalStorage Functions ===== */
+    function getUserData(username) {
+      const data = localStorage.getItem('vocab_' + username);
+      if (data) {
+        return JSON.parse(data);
+      }
+      return { collectedWords: [] };
+    }
+
+    function saveUserData(username, data) {
+      localStorage.setItem('vocab_' + username, JSON.stringify(data));
+    }
+
+    /* ===== Login Functions ===== */
+    function handleLogin() {
+      const username = document.getElementById('username-input').value.trim();
+      if (!username) {
+        showToast('请输入用户名');
+        return;
+      }
+
+      currentUser = username;
+      const userData = getUserData(currentUser);
+
+      if (!localStorage.getItem('vocab_' + currentUser)) {
+        saveUserData(currentUser, userData);
+      }
+
+      document.getElementById('login-page').classList.add('hidden');
+      document.getElementById('main-app').classList.remove('hidden');
+      document.getElementById('display-username').textContent = '欢迎，' + currentUser;
+
+      currentWordIndex = 0;
+      updateWordDisplay();
+      switchPage('learn');
+    }
+
+    function handleLogout() {
+      currentUser = null;
+      document.getElementById('main-app').classList.add('hidden');
+      document.getElementById('login-page').classList.remove('hidden');
+      document.getElementById('username-input').value = '';
+    }
+
+    /* ===== Page Navigation ===== */
+    function switchPage(page) {
+      document.getElementById('learn-page').classList.add('hidden');
+      document.getElementById('collection-page').classList.add('hidden');
+      document.getElementById('review-page').classList.add('hidden');
+
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.remove('active');
+      });
+
+      document.getElementById(page + '-page').classList.remove('hidden');
+      document.querySelector(`.nav-link[data-page="${page}"]`).classList.add('active');
+
+      if (page === 'learn') {
+        updateWordDisplay();
+      } else if (page === 'collection') {
+        renderCollection();
+      } else if (page === 'review') {
+        initReview();
+      }
+    }
+
+    /* ===== Learning Page Functions ===== */
+    function updateWordDisplay() {
+      const word = wordLibrary[currentWordIndex];
+      const userData = getUserData(currentUser);
+      const collectedWords = userData.collectedWords;
+
+      document.getElementById('current-word').textContent = word.word;
+      document.getElementById('word-phonetic').textContent = word.phonetic;
+      document.getElementById('word-pos').textContent = word.pos;
+      document.getElementById('word-frequency').textContent = word.frequency;
+      document.getElementById('word-definition').textContent = word.definition_cn;
+      document.getElementById('word-definition-en').textContent = word.definition_en;
+      document.getElementById('word-example').innerHTML =
+        `<div class="word-example-en">${word.example_en}</div><div class="word-example-cn">${word.example_cn}</div>`;
+
+      isDefinitionVisible = false;
+      document.getElementById('word-definition').classList.add('hidden');
+      document.getElementById('word-definition-en').classList.add('hidden');
+      document.getElementById('word-example').classList.add('hidden');
+      document.getElementById('btn-show-definition').textContent = '显示释义';
+
+      const isCollected = collectedWords.some(w => w.word === word.word);
+      const collectBtn = document.getElementById('btn-collect');
+      const collectText = document.getElementById('collect-text');
+
+      if (isCollected) {
+        collectBtn.disabled = true;
+        collectText.textContent = '已收藏';
+      } else {
+        collectBtn.disabled = false;
+        collectText.textContent = '收藏';
+      }
+
+      document.getElementById('btn-prev').disabled = currentWordIndex === 0;
+      document.getElementById('btn-next').disabled = currentWordIndex === wordLibrary.length - 1;
+      document.getElementById('word-counter').textContent = `${currentWordIndex + 1} / ${wordLibrary.length}`;
+    }
+
+    function toggleDefinition() {
+      isDefinitionVisible = !isDefinitionVisible;
+      const defEl = document.getElementById('word-definition');
+      const defEnEl = document.getElementById('word-definition-en');
+      const exEl = document.getElementById('word-example');
+      const btnEl = document.getElementById('btn-show-definition');
+
+      if (isDefinitionVisible) {
+        defEl.classList.remove('hidden');
+        defEnEl.classList.remove('hidden');
+        exEl.classList.remove('hidden');
+        btnEl.textContent = '隐藏释义';
+      } else {
+        defEl.classList.add('hidden');
+        defEnEl.classList.add('hidden');
+        exEl.classList.add('hidden');
+        btnEl.textContent = '显示释义';
+      }
+    }
+
+    function prevWord() {
+      if (currentWordIndex > 0) {
+        currentWordIndex--;
+        updateWordDisplay();
+      }
+    }
+
+    function nextWord() {
+      if (currentWordIndex < wordLibrary.length - 1) {
+        currentWordIndex++;
+        updateWordDisplay();
+      }
+    }
+
+    function collectWord() {
+      const word = wordLibrary[currentWordIndex];
+      const userData = getUserData(currentUser);
+
+      if (userData.collectedWords.some(w => w.word === word.word)) {
+        return;
+      }
+
+      userData.collectedWords.push({
+        word: word.word,
+        phonetic: word.phonetic,
+        pos: word.pos,
+        frequency: word.frequency,
+        definition_cn: word.definition_cn,
+        definition_en: word.definition_en,
+        example_en: word.example_en,
+        example_cn: word.example_cn,
+        mastery: 0
+      });
+
+      saveUserData(currentUser, userData);
+
+      document.getElementById('btn-collect').disabled = true;
+      document.getElementById('collect-text').textContent = '已收藏';
+
+      showToast('收藏成功！');
+    }
+
+    /* ===== Collection Page Functions ===== */
+    function renderCollection() {
+      const userData = getUserData(currentUser);
+      const collectedWords = userData.collectedWords;
+      const listEl = document.getElementById('collection-list');
+      const emptyEl = document.getElementById('empty-collection');
+      const startBtn = document.getElementById('btn-start-review');
+
+      if (collectedWords.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        startBtn.classList.add('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      startBtn.classList.remove('hidden');
+
+      listEl.innerHTML = collectedWords.map((w, index) => `
+        <div class="collection-item" data-index="${index}">
+          <div class="collection-word">
+            <h3>
+              ${w.word}
+              <span class="mastery-badge mastery-${w.mastery}">
+                ${w.mastery === 0 ? '生词' : w.mastery === 1 ? '一般' : '熟练'}
+              </span>
+            </h3>
+            <p>${w.definition_cn}</p>
+            <span>${w.example_en}</span>
+          </div>
+          <div class="collection-actions">
+            <button class="btn-remove" onclick="removeWord(${index})">移除</button>
+            <button class="btn-review-item" onclick="startReviewFrom(${index})">背诵</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function removeWord(index) {
+      const userData = getUserData(currentUser);
+      userData.collectedWords.splice(index, 1);
+      saveUserData(currentUser, userData);
+      renderCollection();
+      showToast('已移除');
+    }
+
+    function startReviewFrom(index) {
+      startReview();
+    }
+
+    /* ===== Review Page Functions ===== */
+    function initReview() {
+      const userData = getUserData(currentUser);
+      const collectedWords = userData.collectedWords;
+
+      document.getElementById('review-content').classList.remove('hidden');
+      document.getElementById('review-complete').classList.add('hidden');
+      document.getElementById('no-words-review').classList.add('hidden');
+
+      if (collectedWords.length === 0) {
+        document.getElementById('review-content').classList.add('hidden');
+        document.getElementById('no-words-review').classList.remove('hidden');
+        return;
+      }
+
+      reviewQueue = [...collectedWords];
+      shuffleArray(reviewQueue);
+      masteredCount = 0;
+
+      document.getElementById('flashcard').classList.remove('flipped');
+
+      updateProgress();
+      showNextCard();
+    }
+
+    function shuffleArray(array) {
+      for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+      }
+    }
+
+    function showNextCard() {
+      if (reviewQueue.length === 0) {
+        showReviewComplete();
+        return;
+      }
+
+      const word = reviewQueue[0];
+      document.getElementById('flashcard-word').textContent = word.word;
+      document.getElementById('flashcard-definition').textContent = word.definition_cn;
+      document.getElementById('flashcard-definition-en').textContent = word.definition_en;
+      document.getElementById('flashcard-example').innerHTML =
+        `<div>${word.example_en}</div><div style="margin-top:8px;color:#6B7280;">${word.example_cn}</div>`;
+
+      document.getElementById('flashcard').classList.remove('flipped');
+
+      updateProgress();
+    }
+
+    function flipCard() {
+      document.getElementById('flashcard').classList.toggle('flipped');
+    }
+
+    function handleKnow() {
+      if (reviewQueue.length === 0) return;
+
+      const word = reviewQueue.shift();
+
+      const userData = getUserData(currentUser);
+      const wordInData = userData.collectedWords.find(w => w.word === word.word);
+      if (wordInData) {
+        wordInData.mastery = Math.min(wordInData.mastery + 1, 2);
+        saveUserData(currentUser, userData);
+      }
+
+      if (word.mastery >= 2 || (wordInData && wordInData.mastery >= 2)) {
+        masteredCount++;
+      }
+
+      showNextCard();
+    }
+
+    function handleDontKnow() {
+      if (reviewQueue.length === 0) return;
+
+      const word = reviewQueue.shift();
+
+      const userData = getUserData(currentUser);
+      const wordInData = userData.collectedWords.find(w => w.word === word.word);
+      if (wordInData) {
+        wordInData.mastery = 0;
+        saveUserData(currentUser, userData);
+      }
+
+      word.mastery = 0;
+      reviewQueue.push(word);
+
+      showNextCard();
+    }
+
+    function updateProgress() {
+      const userData = getUserData(currentUser);
+      const remaining = reviewQueue.length;
+
+      document.getElementById('mastered-count').textContent = masteredCount;
+      document.getElementById('remaining-count').textContent = remaining;
+    }
+
+    function showReviewComplete() {
+      document.getElementById('review-content').classList.add('hidden');
+      document.getElementById('review-complete').classList.remove('hidden');
+      document.getElementById('review-summary').textContent =
+        `本次复习了 ${masteredCount} 个已掌握的单词，继续加油！`;
+    }
+
+    function startReview() {
+      switchPage('review');
+    }
+
+    /* ===== Toast Notification ===== */
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.add('show');
+
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    /* ===== Keyboard Support ===== */
+    document.getElementById('username-input').addEventListener('keypress', function(e) {
+      if (e.key === 'Enter') {
+        handleLogin();
+      }
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (currentUser && !document.getElementById('login-page').classList.contains('hidden')) {
+        return;
+      }
+
+      const currentPage = document.querySelector('.page-section:not(.hidden)');
+      if (!currentPage) return;
+
+      if (currentPage.id === 'learn-page') {
+        if (e.key === 'ArrowLeft') {
+          prevWord();
+        } else if (e.key === 'ArrowRight') {
+          nextWord();
+        } else if (e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          toggleDefinition();
+        }
+      } else if (currentPage.id === 'review-page') {
+        if (e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          flipCard();
+        } else if (e.key === '1' || e.key === 'y') {
+          handleDontKnow();
+        } else if (e.key === '2' || e.key === 'n') {
+          handleKnow();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
